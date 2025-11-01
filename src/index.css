@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+.font-bruno-ace-sc {
+  font-family: "Bruno Ace SC", sans-serif;
+
+  font-style: normal;
+}
+
+
+
+@font-face {
+    font-family: 'Ceturygothic';
+    src: url('./centurygothic.ttf') format('truetype');
+}
+.font-ceturygothic {
+    font-family: 'Ceturygothic', sans-serif;
+    word-spacing: normal;
+}
+
+.instrument-serif-regular {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+}
+
+/* index.css */
+html { scroll-behavior: smooth; }
+
