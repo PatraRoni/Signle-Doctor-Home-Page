@@ -26,7 +26,7 @@ export default function Navbar() {
             {/* debug: border + overflow-hidden to show/clip the image */}
             <img className=" h-12 w-12" src={logo} alt="" />
             <div className="leading-tight">
-              <div className="text-[12px] tracking-tigher text-[#212121] font-bruno-ace-sc">
+              <div className="text-[18px]  font-bold text-[#5f5f5f] font-ceturygothic">
                 <p>ADRA PHYSIOTHERAPIST & </p>
                 <p>REHABILITATION CENTRE</p>
               </div>

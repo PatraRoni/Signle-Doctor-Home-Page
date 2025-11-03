@@ -41,10 +41,9 @@ export default function MedicalExpertiseSection() {
                         style={{ backgroundImage: `url(${Rectangle})` }}
                     >
                         <span className="relative instrument-serif-regular italic text-[#008173]">
-                            Medical,
+                            expertise
                         </span>
                     </span>
-                    <span className="ml-1">expertise</span>
                 </h1>
 
                 {/* Cards */}

@@ -14,31 +14,20 @@ export default function MedHero() {
             <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8 py-10 lg:py-16">
                 <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
                     {/* Text */}
-                    <div className="order-2 lg:order-1">
+                    <div className="order-2 lg:order-1 space-y-10">
                         <h1 className="text-balance mb-4 font-ceturygothic tracking-tight text-3xl sm:text-4xl md:text-5xl xl:text-6xl 2xl:text-7xl leading-tight text-gray-900">
-                            <span>Your </span>
-                            <span
-                                className="relative inline-flex bg-no-repeat bg-center bg-contain align-baseline"
-                                style={{
-                                    backgroundImage: `url(${Rectangle})`,
-                                    paddingInline: "0.75rem",
-                                    paddingBlock: "0.35rem",
-                                }}
+                            <span className="max-w-[656px]">Your<span
+                                className="px-10 py-10 relative inline-flex items-center bg-no-repeat bg-center bg-contain"
+                                style={{ backgroundImage: `url(${Rectangle})` }}
                             >
                                 <span className="relative instrument-serif-regular italic text-[#008173]">
-                                    Health,
+                                    Health...
                                 </span>
-                            </span>{" "}
-                            <span>Our Priority</span>
+                            </span>Our Priority</span>
                         </h1>
 
-                        <p className="max-w-prose font-ceturygothic text-sm sm:text-base leading-6 sm:leading-7 text-gray-600">
-                            At my clinic, I believe that every patient deserves time, attention,
-                            and empathy. My goal is to provide comprehensive healthcare that
-                            focuses not only on curing illness but also on promoting long-term
-                            wellness. Whether you’re visiting for a routine checkup, a chronic
-                            condition, or preventive care, I strive to ensure you feel heard,
-                            supported, and confident about your health journey.
+                        <p className=" font-ceturygothic text-sm sm:text-base text-[#004039] italic">
+                            At my clinic, every patient receives time, attention, and empathy. We provide comprehensive, preventive, and wellness-focused care, ensuring you feel heard, supported, and confident throughout your health journey.
                         </p>
                         <a
                             href="#login"

@@ -24,10 +24,10 @@ export default function PracticeMomentsGallery({ images = [] }) {
                         style={{ backgroundImage: `url(${Rectangle})` }}
                     >
                         <span className="relative instrument-serif-regular italic text-[#008173]">
-                            Moment,
+                            Moments
                         </span>
                     </span>
-                    <span className="ml-1">from my practice</span>
+                    <span className="ml-1">of service</span>
                 </h1>
 
                 {/* Grid */}
