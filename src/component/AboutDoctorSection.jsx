@@ -1,7 +1,7 @@
 import React from "react";
 import { Instagram, Facebook, Twitter } from "lucide-react";
 import Rectangle from "../assets/Rectangle.png"
-import About from "../assets/About.png"
+import About from "../assets/About.jpg"
 
 
 export default function AboutDoctorSection() {

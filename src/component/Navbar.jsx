@@ -1,17 +1,9 @@
 import React, { useEffect, useState } from "react";
 import { LogIn, Menu, X } from "lucide-react";
+import logo from "../assets/logo.png";
 
-/**
- * Responsive MedConnect Navbar
- * - Mobile: hamburger menu slides down
- * - Desktop: centered links, login button on right
- * - Sticky header with subtle border
- * TailwindCSS required.
- */
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-
-  // Prevent background scroll when mobile menu is open
   useEffect(() => {
     if (open) document.body.style.overflow = "hidden";
     else document.body.style.overflow = "";
@@ -27,17 +19,21 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/90 backdrop-blur border-b border-gray-100">
+    <header className="sticky top-0 z-40 w-full bg-white/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        {/* Left: Logo + Brand */}
         <a href="#home" className="flex items-center gap-2 select-none">
-          <StethoIcon className="h-8 w-8 text-gray-600" />
-          <div className="leading-tight">
-            <div className="text-[18px] tracking-[0.2em] text-gray-800 font-bruno-ace-sc">MEDI<span className="text-teal-700">NIVAA</span></div>
+          <div className="flex items-center gap-4">
+            {/* debug: border + overflow-hidden to show/clip the image */}
+            <img className=" h-12 w-12" src={logo} alt="" />
+            <div className="leading-tight">
+              <div className="text-[12px] tracking-tigher text-[#212121] font-bruno-ace-sc">
+                <p>ADRA PHYSIOTHERAPIST & </p>
+                <p>REHABILITATION CENTRE</p>
+              </div>
+            </div>
           </div>
         </a>
 
-        {/* Desktop nav */}
         <nav className="hidden md:block">
           <ul className="flex items-center gap-8">
             {navLinks.map(({ label, href }) => (
@@ -55,13 +51,9 @@ export default function Navbar() {
 
         {/* Right actions */}
         <div className="flex items-center gap-2">
-          <a
-            href="#login"
-            className="hidden sm:inline-flex items-center gap-2 rounded-md bg-teal-700 px-4 py-2 text-[16px] font-medium text-white shadow-sm transition hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-teal-600/40"
-          >
-            Log in
-            <LogIn className="h-5 w-5" />
-          </a>
+          <div className="leading-tight">
+            <div className="text-[18px] tracking-[0.2em] text-gray-800 font-bruno-ace-sc">MEDI<span className="text-teal-700">NIVAA</span></div>
+          </div>
 
           {/* Mobile menu toggle */}
           <button

@@ -1,11 +1,16 @@
 import React from "react";
 import { Pill, Syringe, Activity, Stethoscope, Baby } from "lucide-react";
 import Rectangle from "../assets/Rectangle.png"
-import icon1 from "../assets/icon1.png"
-import icon2 from "../assets/icon2.png"
-import icon3 from "../assets/icon3.png"
-import icon4 from "../assets/icon4.png"
-import icon5 from "../assets/icon5.png"
+
+import s1 from "../assets/Services/s1.jpg"
+import s2 from "../assets/Services/s2.jpg"
+import s3 from "../assets/Services/s3.jpg"
+import s4 from "../assets/Services/s4.jpg"
+import s5 from "../assets/Services/s5.jpg"
+import s6 from "../assets/Services/s6.jpg"
+import s7 from "../assets/Services/s7.jpg"
+import s8 from "../assets/Services/s8.webp"
+import s9 from "../assets/Services/s9.webp"
 /**
  * MedicalExpertiseSection
  * - Title: "Areas of Medical expertise" with teal oval around "Medical"
@@ -14,11 +19,15 @@ import icon5 from "../assets/icon5.png"
  */
 export default function MedicalExpertiseSection() {
     const items = [
-        { icon: icon1, title: "General\nMedicine" },
-        { icon: icon2, title: "Diabetes\nManagement" },
-        { icon: icon3, title: "Hypertension\nTreatment" },
-        { icon: icon4, title: "Preventive Health\nCheckups" },
-        { icon: icon5, title: "Pediatrics /\nWomen's Health" },
+        { icon: s5, title: "Frozen\nShoulder" },
+        { icon: s3, title: "Sciatica" },
+        { icon: s6, title: "Low\nBack pain" },
+        { icon: s8, title: "Ligament\nInjury" },
+        { icon: s2, title: "Arthritis " },
+        { icon: s1, title: "Cerebral\nPalsy" },
+        { icon: s4, title: "Neuralgia" },
+        { icon: s7, title: "paralysis " },
+        { icon: s9, title: "Spondylitis " },
     ];
 
     return (
@@ -45,7 +54,7 @@ export default function MedicalExpertiseSection() {
                             key={title}
                             className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-gray-200 bg-white px-6 py-8 text-center shadow-[0_1px_0_rgba(0,0,0,0.04)] transition hover:shadow-md"
                         >
-                            <img  className="h-12 w-12" src={icon} alt=""/>
+                            <img  className="h-20 w-20" src={icon} alt=""/>
                             <div className="whitespace-pre-line text-[16px] text-[#004039] font-ceturygothic">{title}</div>
                         </div>
                     ))}

@@ -10,7 +10,7 @@ import Footer from "./component/Footer";
 
 export default function App() {
   return (
-    <div className="min-h-screen w-screen overflow-x-hidden flex flex-col">
+    <div className="min-h-screen max-w-screen overflow-x-hidden flex flex-col">
       <Navbar />
       <main className="flex flex-col w-screen overflow-x-hidden">
         <section id="home" className="scroll-mt-24">
